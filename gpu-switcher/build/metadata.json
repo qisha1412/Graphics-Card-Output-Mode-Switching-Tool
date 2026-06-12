@@ -1,0 +1,13 @@
+{
+  "uuid": "gpu-switcher@qisha1412.github.io",
+  "name": "GPU Switcher",
+  "description": "Quick GPU switching for NVIDIA Optimus / eGPU systems. Supports hybrid, NVIDIA-only, and integrated modes via EnvyControl. Ideal for eGPU setups using Thunderbolt/TGX connections.",
+  "version": 1,
+  "shell-version": ["46", "47", "48", "49", "50"],
+  "url": "https://github.com/qisha1412/gpu-switcher",
+  "settings-schema": "org.gnome.shell.extensions.gpu-switcher",
+  "gettext-domain": "gpu-switcher",
+  "license": "GPL-3.0-or-later",
+  "author": "qisha1412",
+  "contributors": []
+}

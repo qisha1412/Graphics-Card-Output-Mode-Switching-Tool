@@ -1,0 +1,11 @@
+/* GPU Switcher extension stylesheet */
+
+.gpu-switcher-menu-label {
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.gpu-switcher-gpu-info {
+    font-size: 0.9em;
+    color: #aaaaaa;
+}

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="gpu-switcher">
+
+  <enum id="view-mode-enum">
+    <value nick="quick-settings" value="0"/>
+    <value nick="topbar"        value="1"/>
+  </enum>
+
+  <schema id="org.gnome.shell.extensions.gpu-switcher"
+          path="/org/gnome/shell/extensions/gpu-switcher/">
+
+    <key name="view-mode" enum="view-mode-enum">
+      <default>'quick-settings'</default>
+      <summary>View Mode</summary>
+      <description>
+        Where the GPU switcher UI appears:
+        "quick-settings" — integrated into the GNOME Quick Settings panel,
+        "topbar" — a standalone button in the top bar.
+      </description>
+    </key>
+
+    <key name="rtd3" type="b">
+      <default>true</default>
+      <summary>Enable RTD3 Power Management</summary>
+      <description>
+        Pass --rtd3 2 to envycontrol in hybrid mode.
+        Enables runtime D3 power management for the NVIDIA GPU, saving power
+        when the dGPU is idle.
+      </description>
+    </key>
+
+    <key name="force-comp" type="b">
+      <default>false</default>
+      <summary>ForceCompositionPipeline</summary>
+      <description>
+        Pass --force-comp to envycontrol in NVIDIA mode.
+        Reduces screen tearing at the cost of a small performance hit.
+      </description>
+    </key>
+
+    <key name="coolbits" type="b">
+      <default>false</default>
+      <summary>Coolbits</summary>
+      <description>
+        Pass --coolbits to envycontrol in NVIDIA mode.
+        Enables overclocking and fan control via nvidia-settings.
+      </description>
+    </key>
+
+  </schema>
+</schemalist>

@@ -1,0 +1,110 @@
+# GPU Switcher GNOME Shell Extension
+# Copyright (C) 2026 qisha1412
+# This file is distributed under the same license as the GPU Switcher extension.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: gpu-switcher 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-12 00:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "GPU Switcher"
+msgstr ""
+
+msgid "Choose a GPU mode"
+msgstr ""
+
+msgid "Integrated"
+msgstr ""
+
+msgid "Intel / AMD iGPU only — best battery"
+msgstr ""
+
+msgid "Hybrid"
+msgstr ""
+
+msgid "iGPU display + NVIDIA render offload"
+msgstr ""
+
+msgid "NVIDIA"
+msgstr ""
+
+msgid "NVIDIA dGPU only — best performance"
+msgstr ""
+
+msgid "GPU not active"
+msgstr ""
+
+msgid "Switching to %s…"
+msgstr ""
+
+msgid "Switching to %s mode…"
+msgstr ""
+
+msgid "Reboot to apply %s mode"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "View Mode"
+msgstr ""
+
+msgid "Quick Settings panel or standalone top-bar button"
+msgstr ""
+
+msgid "Quick Settings"
+msgstr ""
+
+msgid "Top Bar"
+msgstr ""
+
+msgid "Appearance"
+msgstr ""
+
+msgid "Choose where the GPU switcher appears"
+msgstr ""
+
+msgid "EnvyControl Options"
+msgstr ""
+
+msgid "Flags passed to envycontrol when switching modes"
+msgstr ""
+
+msgid "RTD3 Power Management"
+msgstr ""
+
+msgid "Enable runtime D3 power management for NVIDIA GPU (hybrid mode)"
+msgstr ""
+
+msgid "ForceCompositionPipeline"
+msgstr ""
+
+msgid "Reduce screen tearing in NVIDIA mode (may reduce performance)"
+msgstr ""
+
+msgid "Coolbits"
+msgstr ""
+
+msgid "Enable overclocking / fan control in NVIDIA mode"
+msgstr ""
+
+msgid "About"
+msgstr ""
+
+msgid "Version %d"
+msgstr ""
+
+msgid "General"
+msgstr ""
+
+msgid "GPU"
+msgstr ""
